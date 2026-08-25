@@ -38,7 +38,7 @@ futures-util = "0.3"
 getrandom = "0.3"
 hex = "0.4"
 hmac = "0.12"
-jsonwebtoken = "9"
+jsonwebtoken = "10"
 libc = "0.2.177"
 libfuzzer-sys = "0.4"
 object_store = { version = "0.14.0", default-features = false }
